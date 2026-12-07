@@ -1,0 +1,15 @@
+# Brand Art website + file delivery (Cloudflare Pages)
+name = "brandart"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE_URL = "https://brandart.ca"
+FROM_EMAIL = "hello@brandart.ca"
+ADMIN_EMAIL = "hello@brandart.ca"
+CURRENCY = "cad"
+
+# Create the namespace once (see SETUP.md, step 4) and paste its id here.
+[[kv_namespaces]]
+binding = "DELIVERIES"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"

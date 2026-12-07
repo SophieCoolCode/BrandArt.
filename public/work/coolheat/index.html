@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CoolHeat Comfort Systems</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<style>
+/* VOICE: a calm, plain-spoken local expert; never salesy.
+   IDEA: the guarantee shield; every page is a promise kept.
+   PICTURE: one large guarantee shield, with a placeholder for the final hero.
+   COLOUR and TYPE: white ground, CoolHeat navy, cool blue and heat red always in pairs; Montserrat.
+   LAYOUT: white header with the navy logo, full-width navy and white bands, split bar under each band. */
+:root{color-scheme:light;--navy:#14213D;--blue:#1E6FB8;--red:#D7262E;--cb:#3B8FE0;--cr:#F0444B;--slate:#5B6474;--mist:#F4F6F9;--line:#E3E6EC;--bg:#fff;--ink:#14213D}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
+a{color:var(--blue)}a:hover{color:var(--navy)}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px;line-height:1.25}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(36px,5vw,72px) 0}
+.mist{background:var(--mist)}.dark{background:var(--navy);color:#fff}.dark p{color:#C9D2E3}
+.kick{font-size:13px;font-weight:700;color:var(--red);margin-bottom:10px}
+.lead{font-size:18px;color:var(--slate);max-width:62ch;margin-top:14px}
+.dark .lead{color:#C9D2E3}
+.split{height:6px;background:linear-gradient(90deg,var(--blue) 50%,var(--red) 50%)}
+.top{background:var(--navy);color:#fff;font-size:13px;font-weight:600}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-block:8px}
+.top a{color:#fff;text-decoration:none}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:84px;flex-wrap:wrap}
+.logo{height:64px;width:auto;display:block}
+nav{display:flex;flex-wrap:wrap;gap:4px;flex:1;justify-content:flex-end}
+nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:14px;padding:12px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a.on{background:var(--mist);color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font:700 15px Montserrat,Arial,sans-serif;text-decoration:none;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.ghost{background:transparent;color:var(--navy)}.btn.ghost:hover{background:var(--navy);color:#fff}
+.dark .btn{background:#fff;color:var(--navy);border-color:#fff}.dark .btn.ghost{background:transparent;color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.heroart{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:var(--mist);border-radius:24px;padding:clamp(28px,4vw,56px) 24px;min-height:440px}
+.bigshield{width:min(260px,60%);height:auto;display:block}
+.ph-label{font-size:15px;font-weight:700;color:var(--slate);border:2px dashed #C9D2E3;border-radius:999px;padding:8px 22px}
+@media(prefers-reduced-motion:no-preference){.bigshield{animation:pop .7s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}}}
+.grid{display:grid;gap:18px;margin-top:30px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px;color:var(--navy);text-decoration:none}
+a.card:hover{border-color:var(--blue);color:var(--navy)}
+.card p{color:var(--slate)}
+.card svg.i{width:34px;height:34px}
+.checks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpolyline points='4,13 9,18 20,6' fill='none' stroke='%231E6FB8' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.checks li:nth-child(even)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpolyline points='4,13 9,18 20,6' fill='none' stroke='%23D7262E' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.prod{padding:0;overflow:hidden}
+.prod .ph{height:190px;background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1.5px solid var(--line)}
+.prod .ph img{width:100%;height:190px;object-fit:contain;padding:14px;display:block}
+.prod .ph .ico{width:56px;height:auto}.foot-logo .ico{width:44px;height:auto;display:block}
+.prod .b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.price{font-size:22px;font-weight:800;color:var(--navy);white-space:nowrap}
+.small{font-size:13px;color:var(--slate)}
+.steps{counter-reset:s}.step{counter-increment:s}.step::before{content:counter(s);width:40px;height:40px;border-radius:20px;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.quote{font-size:19px;line-height:1.5;font-weight:600;color:var(--navy)}
+form{display:grid;gap:16px;max-width:640px;margin-top:26px}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:500 16px Montserrat,Arial,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;min-height:48px;color:var(--navy);background:#fff}
+input:focus,select:focus,textarea:focus,a:focus-visible,.btn:focus-visible{outline:3px solid var(--cb);outline-offset:2px}
+.note{background:var(--mist);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--slate)}
+.ok{display:none;background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:14px 16px;font-weight:700}
+table{border-collapse:collapse;width:100%;margin-top:24px}th,td{text-align:left;padding:14px 12px;border-bottom:1.5px solid var(--line)}th{font-size:13px;color:var(--slate)}td.n{text-align:right;white-space:nowrap;font-weight:800}
+footer{background:var(--navy);color:#C9D2E3;font-size:14px}footer a{color:#fff}
+footer .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-block:48px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+.foot-logo{background:#fff;border-radius:16px;padding:16px;display:inline-block}
+.view{display:none}.view.on{display:block}
+.sub{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.sub a{border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:700;font-size:14px;color:var(--navy);min-height:44px;display:inline-flex;align-items:center}.sub a:hover{border-color:var(--blue)}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}nav{justify-content:flex-start}}
+@media(max-width:600px){header{position:static}header .wrap{gap:4px;padding-block:10px}nav{flex-wrap:nowrap;overflow-x:auto;width:100%;justify-content:flex-start}nav a{flex:none}.hero,.g3,.g2,.g4,footer .wrap{grid-template-columns:minmax(0,1fr)}.logo{height:52px}table{font-size:14px}}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>After-hours emergency service: <a href="tel:6133661200">613-366-1200</a></span><span>Book your yearly maintenance online</span></div></div>
+<header><div class="wrap"><a href="#home" aria-label="CoolHeat home"><svg role="img" aria-label="CoolHeat Comfort Systems" class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="58 10 204 132"><path d="M160 16L188 26V51C188 71 175 81 160 88C145 81 132 71 132 51V26Z" fill="#14213D" stroke="#14213D" stroke-width="4.5" stroke-linejoin="round"/><line x1="146" y1="53" x2="156" y2="63" stroke="#3B8FE0" stroke-width="7" stroke-linecap="round"/><line x1="156" y1="63" x2="175" y2="40" stroke="#F0444B" stroke-width="7" stroke-linecap="round"/><path d="M93.8635 108.334Q92.51350000000001 108.334 91.40650000000001 107.6995Q90.29950000000001 107.065 89.638 105.9985Q88.9765 104.932 88.9765 103.582Q88.9765 102.259 89.638 101.179Q90.29950000000001 100.099 91.40650000000001 99.4645Q92.51350000000001 98.83 93.8635 98.83Q95.2135 98.83 96.334 99.4645Q97.4545 100.099 98.116 101.179Q98.7775 102.259 98.7775 103.582Q98.7775 104.932 98.116 105.9985Q97.4545 107.065 96.334 107.6995Q95.2135 108.334 93.8635 108.334ZM93.8635 105.904Q94.8625 105.904 95.51050000000001 105.229Q96.1585 104.554 96.1585 103.582Q96.1585 102.61 95.51050000000001 101.9485Q94.8625 101.287 93.8635 101.287Q92.89150000000001 101.287 92.24350000000001 101.9485Q91.5955 102.61 91.5955 103.582Q91.5955 104.581 92.24350000000001 105.2425Q92.89150000000001 105.904 93.8635 105.904ZM110.8195 118.378Q108.5785 118.378 106.67500000000001 117.649Q104.7715 116.92 103.381 115.6105Q101.9905 114.301 101.20750000000001 112.5055Q100.42450000000001 110.71 100.42450000000001 108.55Q100.42450000000001 106.39 101.20750000000001 104.59450000000001Q101.9905 102.799 103.381 101.4895Q104.7715 100.18 106.67500000000001 99.45100000000001Q108.5785 98.72200000000001 110.8195 98.72200000000001Q113.4385 98.72200000000001 115.504 99.64Q117.5695 100.55799999999999 118.9465 102.286L115.5445 105.364Q114.65350000000001 104.284 113.54650000000001 103.71700000000001Q112.43950000000001 103.15 111.0895 103.15Q109.5235 103.15 108.349 103.825Q107.17450000000001 104.5 106.49950000000001 105.715Q105.8245 106.93 105.8245 108.55Q105.8245 110.17 106.49950000000001 111.38499999999999Q107.17450000000001 112.6 108.349 113.275Q109.5235 113.95 111.0895 113.95Q112.43950000000001 113.95 113.54650000000001 113.38300000000001Q114.65350000000001 112.816 115.5445 111.736L118.9465 114.814Q117.5695 116.542 115.504 117.46000000000001Q113.4385 118.378 110.8195 118.378ZM128.20749999999998 118.243Q125.80449999999999 118.243 123.94149999999999 117.271Q122.07849999999999 116.299 121.012 114.5845Q119.9455 112.87 119.9455 110.656Q119.9455 108.469 121.012 106.75450000000001Q122.07849999999999 105.04 123.94149999999999 104.0815Q125.80449999999999 103.123 128.20749999999998 103.123Q130.6105 103.123 132.487 104.0815Q134.3635 105.04 135.41649999999998 106.75450000000001Q136.46949999999998 108.469 136.46949999999998 110.656Q136.46949999999998 112.87 135.41649999999998 114.5845Q134.3635 116.299 132.487 117.271Q130.6105 118.243 128.20749999999998 118.243ZM128.20749999999998 114.166Q129.5305 114.166 130.408 113.24799999999999Q131.28549999999998 112.33 131.28549999999998 110.656Q131.28549999999998 109.009 130.408 108.1045Q129.5305 107.2 128.20749999999998 107.2Q126.91149999999999 107.2 126.0205 108.1045Q125.1295 109.009 125.1295 110.656Q125.1295 112.33 126.0205 113.24799999999999Q126.91149999999999 114.166 128.20749999999998 114.166ZM146.1895 118.243Q143.7865 118.243 141.9235 117.271Q140.0605 116.299 138.994 114.5845Q137.9275 112.87 137.9275 110.656Q137.9275 108.469 138.994 106.75450000000001Q140.0605 105.04 141.9235 104.0815Q143.7865 103.123 146.1895 103.123Q148.5925 103.123 150.469 104.0815Q152.3455 105.04 153.3985 106.75450000000001Q154.4515 108.469 154.4515 110.656Q154.4515 112.87 153.3985 114.5845Q152.3455 116.299 150.469 117.271Q148.5925 118.243 146.1895 118.243ZM146.1895 114.166Q147.5125 114.166 148.39 113.24799999999999Q149.26749999999998 112.33 149.26749999999998 110.656Q149.26749999999998 109.009 148.39 108.1045Q147.5125 107.2 146.1895 107.2Q144.8935 107.2 144.0025 108.1045Q143.1115 109.009 143.1115 110.656Q143.1115 112.33 144.0025 113.24799999999999Q144.8935 114.166 146.1895 114.166ZM156.8275 118.0V97.96600000000001H161.95749999999998V118.0ZM178.1575 118.0V110.629H170.86749999999998V118.0H165.52149999999997V99.1H170.86749999999998V106.201H178.1575V99.1H183.50349999999997V118.0ZM194.7085 118.243Q192.1165 118.243 190.18599999999998 117.2575Q188.25549999999998 116.272 187.189 114.5575Q186.1225 112.843 186.1225 110.656Q186.1225 108.469 187.1755 106.768Q188.2285 105.06700000000001 190.051 104.095Q191.87349999999998 103.123 194.1685 103.123Q196.3285 103.123 198.1105 104.01400000000001Q199.89249999999998 104.905 200.94549999999998 106.5925Q201.99849999999998 108.28 201.99849999999998 110.71Q201.99849999999998 110.98 201.9715 111.331Q201.94449999999998 111.682 201.9175 111.979H191.27949999999998Q191.6035 113.086 192.535 113.707Q193.4665 114.328 194.8705 114.328Q195.95049999999998 114.328 196.71999999999997 114.0175Q197.4895 113.707 198.2455 113.059L200.94549999999998 115.867Q198.8125 118.243 194.7085 118.243ZM191.1985 109.279H197.1925Q196.9765 108.118 196.18 107.443Q195.3835 106.768 194.19549999999998 106.768Q193.0075 106.768 192.21099999999998 107.443Q191.41449999999998 108.118 191.1985 109.279ZM213.3115 118.0V116.137Q212.17749999999998 118.243 208.9915 118.243Q206.3725 118.243 204.95499999999998 116.947Q203.5375 115.651 203.5375 113.734Q203.5375 111.709 205.08999999999997 110.53450000000001Q206.64249999999998 109.36 210.0445 109.36H212.9605Q212.87949999999998 108.253 212.137 107.6455Q211.3945 107.038 209.8555 107.038Q208.80249999999998 107.038 207.72249999999997 107.37549999999999Q206.64249999999998 107.713 205.88649999999998 108.307L204.1585 104.824Q205.4005 104.014 207.142 103.5685Q208.8835 103.123 210.61149999999998 103.123Q214.1755 103.123 216.13299999999998 104.7565Q218.0905 106.39 218.0905 109.873V118.0ZM212.9605 113.302V112.033H210.7465Q209.50449999999998 112.033 209.005 112.438Q208.50549999999998 112.843 208.50549999999998 113.518Q208.50549999999998 114.166 209.0185 114.58449999999999Q209.5315 115.003 210.42249999999999 115.003Q211.2595 115.003 211.94799999999998 114.58449999999999Q212.63649999999998 114.166 212.9605 113.302ZM227.8645 118.243Q225.05649999999997 118.243 223.4905 116.85249999999999Q221.9245 115.462 221.9245 112.654V107.173H219.79149999999998V103.366H221.9245V100.099H227.0545V103.366H230.40249999999997V107.173H227.0545V112.6Q227.0545 113.41 227.47299999999998 113.842Q227.89149999999998 114.274 228.59349999999998 114.274Q229.48449999999997 114.274 230.15949999999998 113.815L231.42849999999999 117.406Q230.75349999999997 117.838 229.80849999999998 118.0405Q228.8635 118.243 227.8645 118.243Z" fill="#14213D"/><line x1="62" y1="132.7" x2="84" y2="132.7" stroke="#1E6FB8" stroke-width="1.5"/><line x1="236" y1="132.7" x2="258" y2="132.7" stroke="#D7262E" stroke-width="1.5"/><path d="M94.10300000000001 136.076Q93.3525 136.076 92.71125 135.82425Q92.07000000000001 135.5725 91.595 135.11175Q91.12 134.651 90.85400000000001 134.0335Q90.58800000000001 133.416 90.58800000000001 132.675Q90.58800000000001 131.934 90.85400000000001 131.31650000000002Q91.12 130.699 91.595 130.23825Q92.07000000000001 129.7775 92.71125 129.52575000000002Q93.3525 129.274 94.11250000000001 129.274Q94.882 129.274 95.53275000000001 129.53525000000002Q96.18350000000001 129.7965 96.6395 130.3095L96.022 130.908Q95.64200000000001 130.50900000000001 95.167 130.31425000000002Q94.69200000000001 130.1195 94.15050000000001 130.1195Q93.4 130.1195 92.811 130.452Q92.22200000000001 130.7845 91.88000000000001 131.35925Q91.53800000000001 131.934 91.53800000000001 132.675Q91.53800000000001 133.416 91.88000000000001 133.99075Q92.22200000000001 134.5655 92.811 134.898Q93.4 135.2305 94.15050000000001 135.2305Q94.69200000000001 135.2305 95.167 135.03575Q95.64200000000001 134.841 96.022 134.4325L96.6395 135.031Q96.18350000000001 135.544 95.53275000000001 135.81Q94.882 136.076 94.10300000000001 136.076ZM103.905 136.076Q103.13550000000001 136.076 102.4895 135.8195Q101.8435 135.563 101.36850000000001 135.107Q100.8935 134.651 100.6275 134.02875Q100.3615 133.4065 100.3615 132.675Q100.3615 131.9435 100.6275 131.32125000000002Q100.8935 130.699 101.36850000000001 130.243Q101.8435 129.787 102.4895 129.53050000000002Q103.13550000000001 129.274 103.905 129.274Q104.665 129.274 105.30625 129.52575000000002Q105.9475 129.7775 106.42725000000002 130.23825Q106.90700000000001 130.699 107.16825 131.32125000000002Q107.4295 131.9435 107.4295 132.675Q107.4295 133.4065 107.16825 134.02875Q106.90700000000001 134.651 106.42725000000002 135.11175Q105.9475 135.5725 105.30625 135.82425Q104.665 136.076 103.905 136.076ZM103.905 135.2305Q104.6365 135.2305 105.22075000000001 134.898Q105.805 134.5655 106.14225 133.986Q106.4795 133.4065 106.4795 132.675Q106.4795 131.9435 106.14225 131.364Q105.805 130.7845 105.22075000000001 130.452Q104.6365 130.1195 103.905 130.1195Q103.1545 130.1195 102.57025 130.452Q101.986 130.7845 101.64875 131.364Q101.31150000000001 131.9435 101.31150000000001 132.675Q101.31150000000001 133.4065 101.64875 133.986Q101.986 134.5655 102.57025 134.898Q103.1545 135.2305 103.905 135.2305ZM111.88300000000001 136.0V129.35H112.662L115.436 134.024L118.17200000000001 129.35H118.95100000000001L118.96050000000001 136.0H118.0485L118.039 131.1455L115.63550000000001 135.1925H115.19850000000001L112.795 131.1835V136.0ZM123.95550000000001 136.0V129.35H128.6485V130.1765H124.90550000000002V132.4945H128.24V133.3115H124.90550000000002V136.0ZM135.99 136.076Q135.2205 136.076 134.5745 135.8195Q133.92849999999999 135.563 133.4535 135.107Q132.9785 134.651 132.71249999999998 134.02875Q132.4465 133.4065 132.4465 132.675Q132.4465 131.9435 132.71249999999998 131.32125000000002Q132.9785 130.699 133.4535 130.243Q133.92849999999999 129.787 134.5745 129.53050000000002Q135.2205 129.274 135.99 129.274Q136.75 129.274 137.39125 129.52575000000002Q138.0325 129.7775 138.51225 130.23825Q138.992 130.699 139.25324999999998 131.32125000000002Q139.5145 131.9435 139.5145 132.675Q139.5145 133.4065 139.25324999999998 134.02875Q138.992 134.651 138.51225 135.11175Q138.0325 135.5725 137.39125 135.82425Q136.75 136.076 135.99 136.076ZM135.99 135.2305Q136.7215 135.2305 137.30575 134.898Q137.89 134.5655 138.22725 133.986Q138.5645 133.4065 138.5645 132.675Q138.5645 131.9435 138.22725 131.364Q137.89 130.7845 137.30575 130.452Q136.7215 130.1195 135.99 130.1195Q135.2395 130.1195 134.65525 130.452Q134.071 130.7845 133.73375 131.364Q133.3965 131.9435 133.3965 132.675Q133.3965 133.4065 133.73375 133.986Q134.071 134.5655 134.65525 134.898Q135.2395 135.2305 135.99 135.2305ZM143.968 136.0V129.35H146.5615Q147.8535 129.35 148.59449999999998 129.9675Q149.3355 130.585 149.3355 131.668Q149.3355 132.447 148.95549999999997 132.98375Q148.57549999999998 133.5205 147.87249999999997 133.7675L149.4495 136.0H148.414L146.97949999999997 133.9575Q146.77999999999997 133.9765 146.5615 133.9765H144.91799999999998V136.0ZM144.91799999999998 133.169H146.533Q147.445 133.169 147.91525 132.77475Q148.38549999999998 132.3805 148.38549999999998 131.668Q148.38549999999998 130.9555 147.91525 130.566Q147.445 130.1765 146.533 130.1765H144.91799999999998ZM155.195 136.0V130.1765H152.915V129.35H158.41549999999998V130.1765H156.13549999999998V136.0ZM169.94449999999998 136.076Q169.18449999999999 136.076 168.49099999999999 135.84325Q167.79749999999999 135.6105 167.39849999999998 135.24L167.75 134.499Q168.1205 134.8315 168.71425 135.05Q169.308 135.2685 169.94449999999998 135.2685Q170.7995 135.2685 171.19375 134.974Q171.588 134.6795 171.588 134.2425Q171.588 133.9005 171.3695 133.6915Q171.15099999999998 133.4825 170.78999999999996 133.35424999999998Q170.42899999999997 133.226 170.00149999999996 133.131Q169.57399999999998 133.036 169.14175 132.9125Q168.7095 132.789 168.35325 132.58474999999999Q167.99699999999999 132.3805 167.77849999999998 132.04325Q167.55999999999997 131.706 167.55999999999997 131.174Q167.55999999999997 130.661 167.83074999999997 130.22875Q168.1015 129.7965 168.66674999999998 129.53525000000002Q169.232 129.274 170.106 129.274Q170.695 129.274 171.26024999999998 129.426Q171.82549999999998 129.578 172.24349999999998 129.863L171.92999999999998 130.623Q171.5025 130.3475 171.02274999999997 130.2145Q170.54299999999998 130.0815 170.106 130.0815Q169.26049999999998 130.0815 168.87574999999998 130.39025Q168.49099999999999 130.699 168.49099999999999 131.136Q168.49099999999999 131.4875 168.7095 131.69650000000001Q168.928 131.9055 169.289 132.029Q169.64999999999998 132.1525 170.0775 132.25225Q170.505 132.352 170.93725 132.4755Q171.3695 132.599 171.72575 132.7985Q172.082 132.998 172.3005 133.3305Q172.51899999999998 133.663 172.51899999999998 134.1855Q172.51899999999998 134.689 172.24349999999998 135.12125Q171.968 135.5535 171.39324999999997 135.81475Q170.81849999999997 136.076 169.94449999999998 136.076ZM178.51149999999998 136.0V133.682L175.87049999999996 129.35H176.88699999999997L179.015 132.846L181.15249999999997 129.35H182.09299999999996L179.45199999999997 133.682V136.0ZM187.99049999999997 136.076Q187.23049999999998 136.076 186.53699999999998 135.84325Q185.84349999999998 135.6105 185.44449999999998 135.24L185.796 134.499Q186.16649999999998 134.8315 186.76024999999998 135.05Q187.35399999999998 135.2685 187.99049999999997 135.2685Q188.8455 135.2685 189.23975 134.974Q189.634 134.6795 189.634 134.2425Q189.634 133.9005 189.41549999999998 133.6915Q189.19699999999997 133.4825 188.83599999999996 133.35424999999998Q188.47499999999997 133.226 188.04749999999996 133.131Q187.61999999999998 133.036 187.18775 132.9125Q186.75549999999998 132.789 186.39925 132.58474999999999Q186.04299999999998 132.3805 185.82449999999997 132.04325Q185.60599999999997 131.706 185.60599999999997 131.174Q185.60599999999997 130.661 185.87674999999996 130.22875Q186.14749999999998 129.7965 186.71274999999997 129.53525000000002Q187.278 129.274 188.152 129.274Q188.74099999999999 129.274 189.30624999999998 129.426Q189.87149999999997 129.578 190.28949999999998 129.863L189.97599999999997 130.623Q189.5485 130.3475 189.06874999999997 130.2145Q188.58899999999997 130.0815 188.152 130.0815Q187.30649999999997 130.0815 186.92174999999997 130.39025Q186.53699999999998 130.699 186.53699999999998 131.136Q186.53699999999998 131.4875 186.75549999999998 131.69650000000001Q186.974 131.9055 187.33499999999998 132.029Q187.69599999999997 132.1525 188.12349999999998 132.25225Q188.551 132.352 188.98325 132.4755Q189.41549999999998 132.599 189.77175 132.7985Q190.128 132.998 190.3465 133.3305Q190.56499999999997 133.663 190.56499999999997 134.1855Q190.56499999999997 134.689 190.28949999999998 135.12125Q190.01399999999998 135.5535 189.43924999999996 135.81475Q188.86449999999996 136.076 187.99049999999997 136.076ZM196.27249999999998 136.0V130.1765H193.99249999999998V129.35H199.49299999999997V130.1765H197.21299999999997V136.0ZM203.52849999999998 136.0V129.35H208.2215V130.1765H204.47849999999997V132.219H207.813V133.0265H204.47849999999997V135.1735H208.35449999999997V136.0ZM212.8935 136.0V129.35H213.67249999999999L216.4465 134.024L219.18249999999998 129.35H219.9615L219.97099999999998 136.0H219.059L219.0495 131.1455L216.646 135.1925H216.20899999999997L213.8055 131.1835V136.0ZM226.90399999999997 136.076Q226.14399999999998 136.076 225.45049999999998 135.84325Q224.75699999999998 135.6105 224.35799999999998 135.24L224.7095 134.499Q225.07999999999998 134.8315 225.67374999999998 135.05Q226.26749999999998 135.2685 226.90399999999997 135.2685Q227.759 135.2685 228.15324999999999 134.974Q228.54749999999999 134.6795 228.54749999999999 134.2425Q228.54749999999999 133.9005 228.32899999999998 133.6915Q228.11049999999997 133.4825 227.74949999999995 133.35424999999998Q227.38849999999996 133.226 226.96099999999996 133.131Q226.53349999999998 133.036 226.10125 132.9125Q225.66899999999998 132.789 225.31275 132.58474999999999Q224.95649999999998 132.3805 224.73799999999997 132.04325Q224.51949999999997 131.706 224.51949999999997 131.174Q224.51949999999997 130.661 224.79024999999996 130.22875Q225.06099999999998 129.7965 225.62624999999997 129.53525000000002Q226.1915 129.274 227.0655 129.274Q227.65449999999998 129.274 228.21974999999998 129.426Q228.78499999999997 129.578 229.20299999999997 129.863L228.88949999999997 130.623Q228.462 130.3475 227.98224999999996 130.2145Q227.50249999999997 130.0815 227.0655 130.0815Q226.21999999999997 130.0815 225.83524999999997 130.39025Q225.45049999999998 130.699 225.45049999999998 131.136Q225.45049999999998 131.4875 225.66899999999998 131.69650000000001Q225.8875 131.9055 226.24849999999998 132.029Q226.60949999999997 132.1525 227.03699999999998 132.25225Q227.4645 132.352 227.89675 132.4755Q228.32899999999998 132.599 228.68525 132.7985Q229.04149999999998 132.998 229.26 133.3305Q229.47849999999997 133.663 229.47849999999997 134.1855Q229.47849999999997 134.689 229.20299999999997 135.12125Q228.92749999999998 135.5535 228.35274999999996 135.81475Q227.77799999999996 136.076 226.90399999999997 136.076Z" fill="#14213D"/></svg></a>
+<nav id="nav">
+<a href="#approach">Our approach</a><a href="#heating">Heating</a><a href="#cooling">Cooling</a><a href="#water">Water &amp; air</a><a href="#service">Service &amp; repairs</a><a href="#comfortclub">ComfortClub</a><a href="#quotes">Express quotes</a><a href="#contact">Contact</a>
+</nav></div></header>
+
+<main id="app">
+
+<section class="view" id="v-home">
+<div class="band"><div class="wrap hero">
+<div><p class="kick">Your Ottawa Valley heating &amp; cooling service provider</p>
+<h1>No surprises. Guaranteed.</h1>
+<p class="lead">Installs, service and repairs for homes and businesses across Ottawa and the Ottawa Valley, from a family business that has been here since 2013. The total we quote is the total you pay.</p>
+<div class="btns"><a class="btn" href="#quotes">Get an express quote</a><a class="btn ghost" href="#service">Book a service call</a></div></div>
+<div class="heroart">
+<svg viewBox="0 0 220 270" role="img" aria-label="The °CoolHeat guarantee shield" class="bigshield"><path d="M110 8L208 44V128C208 196 164 236 110 262C56 236 12 196 12 128V44Z" fill="#14213D" stroke="#14213D" stroke-width="14" stroke-linejoin="round"/><line x1="62" y1="136" x2="96" y2="170" stroke="#3B8FE0" stroke-width="24" stroke-linecap="round"/><line x1="96" y1="170" x2="160" y2="92" stroke="#F0444B" stroke-width="24" stroke-linecap="round"/></svg>
+<p class="ph-label">Placeholder</p>
+</div>
+</div></div>
+<div class="split"></div>
+<div class="band mist"><div class="wrap">
+<h2>Everything your home’s comfort needs.</h2>
+<div class="grid g3">
+<a class="card" href="#heating"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="#D7262E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z"/></svg><h3>Heat pumps &amp; furnaces</h3><p>Cold-climate heat pumps, high-efficiency gas furnaces and oil-to-gas conversions.</p></a>
+<a class="card" href="#cooling"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="#1E6FB8" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="3" x2="12" y2="21"/><line x1="4.2" y1="7.5" x2="19.8" y2="16.5"/><line x1="4.2" y1="16.5" x2="19.8" y2="7.5"/></svg><h3>Air conditioning</h3><p>Central air conditioners sized for your home, installed and serviced.</p></a>
+<a class="card" href="#water"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="#1E6FB8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg><h3>Water heaters &amp; air quality</h3><p>Tankless water heaters, HRV systems, humidifiers, air cleaners and smart thermostats.</p></a>
+<a class="card" href="#service"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="#D7262E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><h3>Service &amp; repairs</h3><p>We repair and service most brands, with emergency help 24/7, 365 days a year.</p></a>
+<a class="card" href="#comfortclub"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="#1E6FB8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><polyline points="8.5,12 11,14.5 15.5,9.5"/></svg><h3>ComfortClub plans</h3><p>Yearly maintenance and VIP priority service for one low monthly payment.</p></a>
+<a class="card" href="#quotes"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="#D7262E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="12" y2="16"/></svg><h3>Express quotes</h3><p>Prices posted online and a guaranteed quote from a few photos.</p></a>
+</div></div></div>
+<div class="band"><div class="wrap grid g2" style="align-items:center;margin-top:0">
+<div><p class="kick">Our 100% satisfaction guarantee</p><h2>Peace of mind, built in.</h2>
+<ul class="checks"><li>Trained, certified technicians: TSSA certificate #000222535.</li><li>A guaranteed total price: no extra charges during or after the install.</li><li>The No Risk Fix program for older systems.</li><li>Warranty on all our work, and your home protected while we work.</li></ul></div>
+<div class="grid" style="margin-top:0">
+<div class="card"><p class="quote">“Ray and his team saved the day! When my furnace was having issues and the temperature inside my house was dropping fast, CoolHeat Comfort was able to send someone right away.”</p><p class="small">A CoolHeat customer</p></div>
+<div class="card"><p class="quote">“They were all very professional and delivered a quality product on time and on budget.”</p><p class="small">A CoolHeat customer</p></div>
+</div></div></div>
+<div class="split"></div>
+<div class="band dark"><div class="wrap" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div><h2>Prevent breakdowns. Join the ComfortClub.</h2><p class="lead">Yearly maintenance, priority service and savings, from $12.50 a month.</p></div>
+<a class="btn" href="#comfortclub">View the plans</a></div></div>
+</section>
+
+<section class="view" id="v-approach"><div class="band"><div class="wrap">
+<p class="kick">Serving the Ottawa Valley since 2013</p><h1>A family business that stays after the install.</h1>
+<p class="lead">CoolHeat Comfort Systems is a family business based in Cumberland, five minutes east of Ottawa. We make sure you are 100% satisfied and taken care of, and we keep serving you long after your new system is in.</p>
+<div class="grid g3">
+<div class="card"><h3>Dedicated to you</h3><p>We answer your questions about your system, modern technologies and the government rebates you may qualify for.</p></div>
+<div class="card"><h3>Well trained, highly skilled</h3><p>Our technicians complete ongoing training on modern HVAC systems, and they respect you, your home and your time.</p></div>
+<div class="card"><h3>Your home protected</h3><p>Floors, walls, furniture and door frames are covered, with protective runners on every work area. If damage ever happens, we repair or replace it.</p></div>
+</div></div></div>
+<div class="band mist"><div class="wrap grid g2" style="margin-top:0;align-items:center">
+<div><p class="kick">Reliable and established</p><h2>The total we quote is the total you pay.</h2><p class="lead">No additional charges or surprises during or after the installation, once a pre-inspection or approved photos and videos confirm the job. If our team ever falls short of our standards, we may give you a free year of ComfortClub membership.</p></div>
+<div class="card"><p class="kick">President, Director of Sales</p><h3>Ray Richer</h3><p>Ray learned the trade as a sales representative for larger companies like Direct Energy, then started his own, built on one idea: an HVAC company can be informative, never pushy, and always have its clients’ best interests at heart.</p></div>
+</div></div>
+<div class="band"><div class="wrap"><p class="kick">Our community</p><h2>Fundraising and events.</h2>
+<div class="grid g3"><div class="card"><h3>Kids Monster Mash</h3><p>A Halloween food drive and fundraiser hosted by our team, with over 400 guests.</p></div><div class="card"><h3>Stuff the Race Car</h3><p>A donation drive and tour of the OCCRC.</p></div><div class="card"><h3>Race Day 2023</h3><p>Racing to Save Lives.</p></div></div></div></div>
+</section>
+
+<section class="view" id="v-heating"><div class="band"><div class="wrap">
+<p class="kick">Heating systems</p><h1>Heat pumps and furnaces, built for Ottawa winters.</h1>
+<p class="lead">The heat pumps we offer are designed for cold climates: full heating capacity at −20 °C and heating down to −30 °C and beyond. Prefer gas? Our high-efficiency furnaces are installed by certified technicians.</p>
+<div class="note" style="margin-top:22px;max-width:760px"><b>Up to $7,500 in heat pump rebates.</b> As a registered Home Renovation Savings contractor, we confirm your eligibility, submit your pre-installation application, install your heat pump, then complete your post-installation application.</div>
+<h2 style="margin-top:44px">Heat pumps</h2><div class="grid g4" data-cat="heat-pumps"></div>
+<h2 style="margin-top:44px">Furnaces</h2><div class="grid g4" data-cat="furnaces"></div>
+<p class="small" style="margin-top:20px">Prices from coolheatcomfort.ca, November 2026. Online prices are based on average installation cost in our local service area. Get a quote or book a free in-home consultation.</p>
+</div></div></section>
+
+<section class="view" id="v-cooling"><div class="band"><div class="wrap">
+<p class="kick">Cooling systems</p><h1>Air conditioners, sized right and installed right.</h1>
+<p class="lead">When installing a new cooling system, it is important to get the right size for your home. We help you choose, then install it with the same guaranteed price.</p>
+<div class="grid g4" data-cat="cooling"></div>
+<p class="small" style="margin-top:20px">Prices from coolheatcomfort.ca, November 2026, based on average installation cost.</p>
+</div></div></section>
+
+<section class="view" id="v-water"><div class="band"><div class="wrap">
+<p class="kick">Water heating &amp; air quality</p><h1>Endless hot water and cleaner air.</h1>
+<h2 style="margin-top:36px">Tankless water heaters</h2><div class="grid g4" data-cat="water"></div>
+<h2 style="margin-top:44px">Air quality &amp; thermostats</h2><div class="grid g4" data-cat="air"></div>
+<p class="small" style="margin-top:20px">Prices from coolheatcomfort.ca, November 2026.</p>
+</div></div></section>
+
+<section class="view" id="v-service"><div class="band"><div class="wrap">
+<p class="kick">We repair and service most brands</p><h1>Emergency and everyday service.</h1>
+<p class="lead">Our trained, certified technicians inspect, diagnose faulty components and repair them, for emergencies and regular calls alike.</p>
+<div class="grid g3">
+<div class="card"><h3>Service call</h3><p class="price">$159</p><p>Travel and up to one hour of diagnostics and repair on the first visit. We quote any further work before we do it.</p></div>
+<div class="card"><h3>After-hours emergency</h3><p class="price">$259</p><p>Help outside regular hours, 24/7, 365 days a year. Regular hours: Monday to Friday, 8 am to 6 pm.</p></div>
+<div class="card"><h3>Yearly maintenance</h3><p class="price">from $179</p><p>Cleaning and inspection for furnaces, air conditioners, heat pumps, water heaters and more.</p></div>
+</div>
+<p class="small" style="margin-top:16px">Payment is collected before a technician is dispatched. Prices for our local area; rates differ outside Ottawa.</p>
+</div></div>
+<div class="band mist"><div class="wrap grid g2" style="margin-top:0;align-items:center">
+<div><p class="kick">Designed for older equipment</p><h2>The No Risk Fix program.</h2><p class="lead">You don’t want to spend thousands on a new system when yours could run for years more. We do our best to fix it. If the parts would cost more than a new unit and you decide not to repair, the cost of our service goes toward your new unit.</p></div>
+<ul class="checks"><li>Our technicians diagnose and replace faulty parts.</li><li>If your equipment fails again within 3 months, labour charges (up to 2 hours) go toward a new system.</li><li>We must be able to reproduce the concern to find its cause.</li></ul>
+</div></div></section>
+
+<section class="view" id="v-comfortclub"><div class="band"><div class="wrap">
+<p class="kick">ComfortClub maintenance plans</p><h1>Life is better with a plan.</h1>
+<p class="lead">Your yearly preventative maintenance, cleaning and inspection, for an affordable monthly payment. Catch worn parts before they fail and keep your equipment running at its best.</p>
+<div class="scroll"><table><thead><tr><th>Plan</th><th style="text-align:right">Per month</th></tr></thead><tbody id="plans"></tbody></table></div>
+<ul class="checks"><li>VIP priority service for emergencies and repairs, 24/7, 365 days a year.</li><li>Discounts and savings on CoolHeat products and services.</li><li>Sign up and receive a 20% off gift card to book this year’s maintenance visit.</li><li>Cancel anytime. Your plan moves with you to your new home.</li></ul>
+<p class="small" style="margin-top:20px">After 11 consecutive months of membership, we schedule your visit in month 12. Plan prices are locked for 12 months, then renewable. Prices from coolheatcomfort.ca, November 2026.</p>
+</div></div></section>
+
+<section class="view" id="v-quotes"><div class="band"><div class="wrap">
+<p class="kick">Express quotes</p><h1>A new system, quoted without a visit.</h1>
+<div class="grid g3 steps"><div class="card step"><h3>Choose online</h3><p>Browse the systems we install and pick the ones you’d like quoted.</p></div><div class="card step"><h3>Tell us about your home</h3><p>Send your details and a few photos of your current equipment.</p></div><div class="card step"><h3>Get a guaranteed quote</h3><p>We send a personal quote. Larger projects may need a pre-inspection.</p></div></div>
+<form id="qform"><label>Your name<input name="n" required autocomplete="name"></label><label>Phone or email<input name="c" required></label>
+<label>What would you like quoted?<select name="s"><option>Heat pump</option><option>Furnace</option><option>Air conditioner</option><option>Tankless water heater</option><option>Air quality</option><option>Something else</option></select></label>
+<label>Tell us about your project<textarea name="m" rows="4"></textarea></label>
+<p class="note">Then email photos of your existing outdoor unit and indoor equipment to sales@coolheatcomfort.ca.</p>
+<button class="btn" type="submit">Send my request</button><p class="ok" id="qok" role="status">This preview doesn’t send messages yet. On the live site, your request goes to the CoolHeat team.</p></form>
+</div></div></section>
+
+<section class="view" id="v-team"><div class="band"><div class="wrap">
+<p class="kick">Join our team</p><h1>Licensed HVAC technician wanted.</h1>
+<p class="lead">CoolHeat Comfort Systems is looking for a passionate, hard-working licensed HVAC technician to join our growing team in Cumberland, serving the Ottawa Valley.</p>
+<ul class="checks"><li>Minimum G2 gas licence required.</li><li>$35 to $50 an hour, based on abilities and experience.</li><li>Residential refrigeration licence (313A or 313D and ODP) an asset.</li></ul>
+<div class="btns"><a class="btn" href="#contact">Get in touch</a></div>
+</div></div></section>
+
+<section class="view" id="v-contact"><div class="band"><div class="wrap grid g2" style="margin-top:0">
+<div><p class="kick">Get in touch</p><h1>We’re five minutes east of Ottawa.</h1>
+<ul class="checks"><li><span><b>Phone and 24/7 emergencies:</b> 613-366-1200</span></li><li><span><b>Email:</b> sales@coolheatcomfort.ca</span></li><li><span><b>Address:</b> 2591 Regional Road 174, Ottawa, Ontario</span></li><li><span><b>Hours:</b> Monday to Friday, 8 am to 6 pm</span></li><li><span><b>Service area:</b> Ottawa, Prescott-Russell, Stormont, Dundas, Glengarry and surrounding communities</span></li></ul></div>
+<form id="cform" style="margin-top:0"><label>Your name<input required autocomplete="name"></label><label>Phone or email<input required></label><label>How can we help?<textarea rows="5"></textarea></label><button class="btn" type="submit">Send</button><p class="ok" id="cok" role="status">This preview doesn’t send messages yet. Call 613-366-1200 to reach the team.</p></form>
+</div></div></section>
+
+</main>
+<div class="split"></div>
+<footer><div class="wrap">
+<div><span class="foot-logo"><svg aria-hidden="true" class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="128 12 64 80"><path d="M160 16L188 26V51C188 71 175 81 160 88C145 81 132 71 132 51V26Z" fill="#14213D" stroke="#14213D" stroke-width="4.5" stroke-linejoin="round"/><line x1="146" y1="53" x2="156" y2="63" stroke="#3B8FE0" stroke-width="7" stroke-linecap="round"/><line x1="156" y1="63" x2="175" y2="40" stroke="#F0444B" stroke-width="7" stroke-linecap="round"/></svg></span><p style="margin-top:14px;font-weight:700;color:#fff">Your comfort is our passion.</p></div>
+<div><h3>Services</h3><p><a href="#heating">Heating</a><br><a href="#cooling">Cooling</a><br><a href="#water">Water &amp; air</a><br><a href="#service">Service &amp; repairs</a><br><a href="#comfortclub">ComfortClub</a></p></div>
+<div><h3>Company</h3><p><a href="#approach">Our approach</a><br><a href="#quotes">Express quotes</a><br><a href="#team">Join our team</a><br><a href="#contact">Contact</a></p></div>
+<div><h3>CoolHeat Comfort Systems</h3><p>2591 Regional Road 174, Ottawa, Ontario<br>613-366-1200<br>TSSA certified #000222535</p></div>
+</div></footer>
+<script>
+{
+const P={
+"heat-pumps": [
+{
+"t": "ProAir R410A Ducted Heat Pump",
+"p": 7677.76,
+"i": ""
+},
+{
+"t": "Midea EVOX R410A Ducted Heat Pump",
+"p": 8496.11,
+"i": ""
+},
+{
+"t": "Comfort-Aire VMH Ductless Heat Pump",
+"p": 9499.0,
+"i": "img/comfort-aire-vmh-ductless-heat-pump.jpg"
+},
+{
+"t": "Tosot Multi-Zone Ductless Heat Pump",
+"p": 9999.0,
+"i": ""
+},
+{
+"t": "Comfort-Aire VCD Ducted Heat Pump",
+"p": 9999.0,
+"i": ""
+},
+{
+"t": "Midea EVOX R454B Ducted Heat Pump",
+"p": 10206.26,
+"i": "img/midea-evox-r454b-ducted-heat-pump.png"
+},
+{
+"t": "Rheem RD17AZ Heat Pump",
+"p": 11799.0,
+"i": ""
+},
+{
+"t": "Bosch Climate 5000 Ductless Heat Pump",
+"p": 11999.0,
+"i": ""
+},
+{
+"t": "Bosch Ducted Heat Pump",
+"p": 12999.0,
+"i": "img/bosch-ducted-heat-pump.jpg"
+}
+],
+"furnaces": [
+{
+"t": "Midea 96% Two-Stage Gas Furnace MGV96",
+"p": 4749.0,
+"i": ""
+},
+{
+"t": "Goodman 96% Two-Stage Furnace GR9T96",
+"p": 5249.0,
+"i": "img/goodman-two-stage-furnace-gr9t96.jpg"
+},
+{
+"t": "Rheem 96% Two-Stage Furnace R96V",
+"p": 6449.0,
+"i": "img/rheem-furnace-r96v.png"
+},
+{
+"t": "Bosch 96% Two-Stage Furnace BGH96",
+"p": 6575.0,
+"i": "img/bosch-furnace-bgh96-series.png"
+},
+{
+"t": "Daikin 96% Two-Stage Gas Furnace DR96TN",
+"p": 6749.0,
+"i": ""
+},
+{
+"t": "Daikin 96% Two-Stage Communicating Gas Furnace DR96TC",
+"p": 7749.0,
+"i": ""
+},
+{
+"t": "Rheem 98% Modulating Furnace R98MV",
+"p": 8349.0,
+"i": ""
+}
+],
+"cooling": [
+{
+"t": "Goodman 13 SEER Air Conditioner",
+"p": 4749.0,
+"i": ""
+},
+{
+"t": "Continental 13.4 SEER2 Air Conditioner",
+"p": 4950.0,
+"i": "img/continental-13-4-seer2-air-conditioner.jpg"
+},
+{
+"t": "Goodman 16 SEER Air Conditioner",
+"p": 5569.0,
+"i": ""
+},
+{
+"t": "Rheem 13 SEER Air Conditioner",
+"p": 5695.0,
+"i": ""
+},
+{
+"t": "Lennox Merit Series Air Conditioner",
+"p": 5869.0,
+"i": ""
+},
+{
+"t": "Rheem 16 SEER Air Conditioner",
+"p": 6469.0,
+"i": ""
+}
+],
+"water": [
+{
+"t": "Rheem Tankless Water Heater - 120K BTU",
+"p": 5499.0,
+"i": ""
+},
+{
+"t": "Rinnai Tankless Water Heater - 130K BTU",
+"p": 5999.0,
+"i": ""
+},
+{
+"t": "Rheem Tankless Water Heater - 199K BTU",
+"p": 5999.0,
+"i": ""
+},
+{
+"t": "Bosch Tankless Water Heater - 160K BTU",
+"p": 6099.0,
+"i": ""
+},
+{
+"t": "Bosch Tankless Water Heater - 199K BTU",
+"p": 6499.0,
+"i": "img/bosch-tankless-water-heater-199k-btu.jpg"
+},
+{
+"t": "Rinnai Tankless Water Heater - 180K BTU",
+"p": 6499.0,
+"i": ""
+},
+{
+"t": "IBC Tankless Water Heater - 199K BTU",
+"p": 6499.0,
+"i": ""
+},
+{
+"t": "Rinnai Tankless Water Heater - 199K BTU",
+"p": 6999.0,
+"i": "img/rinnai-tankless-water-heater-199k-btu.jpg"
+}
+],
+"air": [
+{
+"t": "Ecobee Smart Thermostat Lite",
+"p": 449.0,
+"i": ""
+},
+{
+"t": "Ecobee Smart Thermostat Enhanced",
+"p": 499.0,
+"i": ""
+},
+{
+"t": "Ecobee Smart Thermostat Premium",
+"p": 559.0,
+"i": "img/ecobee-smart-thermostat-premium.jpg"
+},
+{
+"t": "General Air Humidifier 1042",
+"p": 749.99,
+"i": ""
+},
+{
+"t": "GeneralAire Air Cleaner - GF1625-11",
+"p": 899.99,
+"i": ""
+},
+{
+"t": "General Air Humidifier 1099",
+"p": 949.99,
+"i": ""
+},
+{
+"t": "Lifebreath HRV 163 CFM",
+"p": 4049.0,
+"i": ""
+},
+{
+"t": "Lifebreath HRV 97 CFM",
+"p": 4349.0,
+"i": ""
+},
+{
+"t": "Lifebreath HRV 182 CFM",
+"p": 4399.99,
+"i": "img/lifebreath-rnc-205-hrv.jpg"
+}
+]
+};
+const ICON=document.querySelector('.foot-logo svg').outerHTML;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'$'+n.toLocaleString('en-CA',{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
+document.querySelectorAll('[data-cat]').forEach(g=>{g.innerHTML=(P[g.dataset.cat]||[]).map(p=>`<div class="card prod"><div class="ph">${p.i?`<img src="${esc(p.i)}" alt="${esc(p.t)}" loading="lazy">`:ICON}</div><div class="b"><h3>${esc(p.t)}</h3><p class="small">Installed, from</p><p class="price">${money(p.p)}</p><a class="btn ghost" href="#quotes" style="margin-top:8px">Get a quote</a></div></div>`).join('')});
+const plans=[['Furnace',12.5],['Air conditioner',12.5],['Ducted heat pump',12.5],['Water heater',12.5],['Fireplace',12.5],['Furnace and AC combo',19.99],['Ductless AC',19.99],['Boiler',19.99]];
+document.getElementById('plans').innerHTML=plans.map(([n,p])=>`<tr><td>${n} plan</td><td class="n">${money(p)}</td></tr>`).join('');
+const views=['home','approach','heating','cooling','water','service','comfortclub','quotes','team','contact'];
+function show(){const h=location.hash.slice(1);const v=views.includes(h)?h:'home';document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);show();
+for(const [f,o] of [['qform','qok'],['cform','cok']]){document.getElementById(f).addEventListener('submit',e=>{e.preventDefault();document.getElementById(o).style.display='block'})}
+}
+</script>
+
+<!-- Brand Art: back-to-portfolio page peel -->
+<style>
+.ba-peel{position:fixed;top:0;right:0;width:96px;height:96px;z-index:2147483647;display:block;text-decoration:none;transition:width .25s ease,height .25s ease;filter:drop-shadow(-2px 3px 4px rgba(0,0,0,.3))}
+.ba-peel:hover,.ba-peel:focus-visible{width:132px;height:132px}
+.ba-peel:focus-visible{outline:3px solid #D9577A;outline-offset:2px}
+.ba-under{position:absolute;inset:0;background:#121212;clip-path:polygon(0 0,100% 0,100% 100%)}
+.ba-under svg{position:absolute;right:10px;top:9px;width:24px;height:24px}
+.ba-under b{position:absolute;right:7px;top:38px;font:600 10px/1 Poppins,Arial,sans-serif;color:#fff;white-space:nowrap}
+.ba-peel:hover .ba-under svg,.ba-peel:focus-visible .ba-under svg{width:30px;height:30px;right:12px;top:11px}
+.ba-peel:hover .ba-under b,.ba-peel:focus-visible .ba-under b{font-size:12px;top:48px;right:9px}
+.ba-flap{position:absolute;inset:0;clip-path:polygon(0 0,100% 100%,36% 64%);background:linear-gradient(225deg,#FBEFF3 0%,#ffffff 45%,#e9dde1 100%)}
+.ba-flap::after{content:"";position:absolute;inset:0;background:linear-gradient(225deg,rgba(217,87,122,0) 46%,rgba(217,87,122,.35) 50%,rgba(217,87,122,0) 56%)}
+@media (max-width:600px){.ba-peel{width:82px;height:82px}.ba-under b{top:34px;font-size:9.5px}}
+@media (prefers-reduced-motion:reduce){.ba-peel{transition:none}}
+@media print{.ba-peel{display:none}}
+</style>
+<a class="ba-peel" href="../../portfolio.html#site-coolheat" aria-label="Back to the Brand Art portfolio" title="Back to Brand Art portfolio">
+  <span class="ba-under"><svg viewBox="123 38 34 34" aria-hidden="true"><path d="M138.600 38.000 L123.000 72.000 L131.500 72.000 L135.000 63.500 L138.600 63.500 L138.600 57.877 L138.585 57.870 L138.400 57.771 L138.222 57.661 L138.052 57.539 L137.890 57.406 L137.737 57.263 L137.594 57.110 L137.461 56.948 L137.339 56.778 L137.229 56.600 L137.130 56.415 L137.044 56.225 L136.970 56.029 L136.909 55.828 L136.861 55.624 L136.827 55.418 L136.807 55.209 L136.800 55.000 L136.807 54.791 L136.827 54.582 L136.861 54.376 L136.909 54.172 L136.970 53.971 L137.044 53.775 L137.130 53.585 L137.229 53.400 L137.339 53.222 L137.461 53.052 L137.594 52.890 L137.737 52.737 L137.890 52.594 L138.052 52.461 L138.222 52.339 L138.400 52.229 L138.585 52.130 L138.600 52.123 Z" fill="#fff"/><path d="M141.400 63.500 L145.000 63.500 L148.500 72.000 L157.000 72.000 L141.400 38.000 L141.400 52.123 L141.415 52.130 L141.600 52.229 L141.778 52.339 L141.948 52.461 L142.110 52.594 L142.263 52.737 L142.406 52.890 L142.539 53.052 L142.661 53.222 L142.771 53.400 L142.870 53.585 L142.956 53.775 L143.030 53.971 L143.091 54.172 L143.139 54.376 L143.173 54.582 L143.193 54.791 L143.200 55.000 L143.193 55.209 L143.173 55.418 L143.139 55.624 L143.091 55.828 L143.030 56.029 L142.956 56.225 L142.870 56.415 L142.771 56.600 L142.661 56.778 L142.539 56.948 L142.406 57.110 L142.263 57.263 L142.110 57.406 L141.948 57.539 L141.778 57.661 L141.600 57.771 L141.415 57.870 L141.400 57.877 Z" fill="#D9577A"/></svg><b>&larr; Back</b></span>
+  <span class="ba-flap"></span>
+</a>
+<script id="ba-peel-hide">try{if(/[?&]preview=1/.test(location.search)){document.querySelector(".ba-peel").style.display="none"}}catch(e){}</script>
+</body>
+</html>

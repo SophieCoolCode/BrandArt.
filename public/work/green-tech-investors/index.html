@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Tech Investors</title>
+<meta name="description" content="Green Tech Investors is the Canadian media company and open community where green tech founders and investors find each other. Free to join.">
+<meta property="og:title" content="Green Tech Investors: where green tech meets capital">
+<meta property="og:description" content="The Canadian community for green tech founders and the investors who back them. Free to join.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIuMDAgNTEyLjAwIiB3aWR0aD0iNTEyLjAwIiBoZWlnaHQ9IjUxMi4wMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJHcmVlbiBUZWNoIEludmVzdG9ycyBhcHAgaWNvbiI+PHRpdGxlPkdyZWVuIFRlY2ggSW52ZXN0b3JzIGFwcCBpY29uPC90aXRsZT48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImdzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjE0IiB5MT0iODQiIHgyPSI4NiIgeTI9IjMwIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwMEM5OEQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwMUJBRjIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNTEyLjAiIGhlaWdodD0iNTEyLjAiIHJ4PSIxMjIiIGZpbGw9IiMwQjFENEQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMS4zMjUgMjAuNTc1KSBzY2FsZSg0LjMwMDApIj48cGF0aCBkPSJNNDAgNThDMjggNDQgMzQgMjYgNTIgMjRDNTYgNDAgNTAgNTIgNDAgNThaIiBmaWxsPSIjMDBDOThEIi8+PHBhdGggZD0iTTE0IDg0TDQwIDU4TDU2IDY4TDg2IDMwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ3MpIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijg2IiBjeT0iMzAiIHI9IjkiIGZpbGw9IiMwMUJBRjIiLz48L2c+PC9zdmc+Cg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: navy opens and closes the page; white carries the reading; mint marks what members get.
+   Single theme by choice: the brand guidelines fix navy and white as the two grounds. */
+:root {
+  color-scheme: light;
+  --navy: #0B1D4D;
+  --emerald: #00C98D;
+  --mint: #CFF7EA;
+  --cyan: #01BAF2;
+  --white: #FFFFFF;
+  --slate: #5B6785;
+  --line: #E3E7EF;
+  --line-on-navy: rgba(255, 255, 255, 0.12);
+  --gradient: linear-gradient(90deg, #00C98D 0%, #01BAF2 100%);
+  --font: "Inter", Arial, sans-serif;
+  --r-card: 8px;
+  --r-field: 15px;
+  --r-pill: 999px;
+  --max: 1200px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--white); color: var(--slate); font-family: var(--font); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { color: var(--navy); text-wrap: balance; }
+h1 { font-size: clamp(40px, 6vw, 56px); font-weight: 800; line-height: 1.08; letter-spacing: -0.02em; }
+h2 { font-size: clamp(26px, 3.4vw, 32px); font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
+h3 { font-size: 20px; font-weight: 700; line-height: 1.3; }
+a { color: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+.section { padding: 80px 0; }
+.label { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--navy); }
+.on-navy .label { color: var(--emerald); }
+.lede { font-size: 18px; max-width: 62ch; }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.dot { color: var(--cyan); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border-radius: var(--r-pill); font: 700 16px/1 var(--font); text-decoration: none; cursor: pointer; border: 2px solid transparent; transition: transform 0.15s ease, background-color 0.15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--emerald); color: var(--navy); }
+.btn-primary:hover { background: #19D69C; }
+.btn-ghost { background: transparent; color: var(--mint); border-color: var(--mint); }
+.btn-ghost:hover { background: rgba(207, 247, 234, 0.1); }
+.btn-outline { background: transparent; color: var(--navy); border-color: var(--navy); }
+.btn-outline:hover { background: rgba(11, 29, 77, 0.05); }
+
+/* header */
+.site-header { position: sticky; top: 0; z-index: 10; background: var(--navy); border-bottom: 1px solid var(--line-on-navy); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
+.logo { display: block; line-height: 0; }
+.logo svg { height: 56px; width: auto; display: block; }
+.nav { display: flex; align-items: center; gap: 32px; }
+.nav a:not(.btn) { color: var(--white); text-decoration: none; font-size: 15px; font-weight: 600; }
+.nav a:not(.btn):hover { color: var(--mint); }
+.nav .btn { min-height: 40px; padding: 0 20px; font-size: 15px; }
+
+/* hero */
+.hero { background: var(--navy); color: var(--white); position: relative; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(207, 247, 234, 0.16) 1.5px, transparent 1.5px); background-size: 24px 24px; mask-image: linear-gradient(90deg, transparent 35%, #000 100%); -webkit-mask-image: linear-gradient(90deg, transparent 35%, #000 100%); }
+.hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center; padding-top: 88px; padding-bottom: 96px; }
+.hero h1 { color: var(--white); }
+.hero h1 .key { background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero .lede { color: rgba(255, 255, 255, 0.86); }
+.hero-copy { display: flex; flex-direction: column; gap: 24px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
+.hero-note { font-size: 14px; color: rgba(255, 255, 255, 0.7); }
+.hero-art svg { width: 100%; height: auto; display: block; }
+
+/* why now */
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; margin-top: 48px; }
+.stat { border-top: 1px solid var(--line); padding-top: 24px; }
+.stat .num { font-size: clamp(56px, 8vw, 72px); font-weight: 800; line-height: 1; letter-spacing: -0.02em; color: var(--emerald); font-variant-numeric: tabular-nums; }
+.stat .what { margin-top: 12px; font-size: 18px; font-weight: 600; color: var(--navy); max-width: 30ch; }
+.stat .src { margin-top: 8px; font-size: 14px; }
+
+/* paths */
+.paths { background: #F6F8FB; }
+.path-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+.path { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; display: flex; flex-direction: column; }
+.path-head { background: var(--navy); padding: 24px 32px; display: flex; flex-direction: column; gap: 8px; }
+.path-head h3 { color: var(--white); font-size: 24px; }
+.path-head .label { color: var(--emerald); }
+.path-body { padding: 32px; display: flex; flex-direction: column; gap: 24px; flex: 1; }
+.checks { display: flex; flex-direction: column; gap: 12px; }
+.checks li { display: grid; grid-template-columns: 20px 1fr; gap: 12px; align-items: start; color: var(--navy); }
+.checks li::before { content: ""; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: var(--cyan); }
+.path-body .btn { align-self: flex-start; margin-top: auto; }
+
+/* what you get */
+.offer-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 48px; }
+.offer { border: 1px solid var(--line); border-radius: var(--r-card); padding: 32px; display: flex; flex-direction: column; gap: 12px; }
+.offer .when { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--navy); }
+.offer.is-brief { background: var(--mint); border-color: transparent; grid-column: span 3; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: center; }
+.offer.is-brief p, .offer.is-brief li { color: var(--navy); }
+.series { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.series li { background: var(--white); border-radius: var(--r-card); padding: 20px; display: flex; flex-direction: column; gap: 4px; }
+.series strong { color: var(--navy); font-size: 16px; }
+.series span { font-size: 14px; color: var(--slate); }
+
+/* join */
+.join { background: var(--navy); color: var(--white); }
+.join h2 { color: var(--white); }
+.join .lede { color: rgba(255, 255, 255, 0.86); }
+.join .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.join-points { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.join-points li { display: grid; grid-template-columns: 20px 1fr; gap: 12px; color: rgba(255, 255, 255, 0.86); }
+.join-points li::before { content: ""; width: 10px; height: 10px; margin-top: 8px; border-radius: 50%; background: var(--cyan); }
+.form-card { background: var(--white); border-radius: var(--r-card); padding: 32px; color: var(--slate); }
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: #EEF1F6; border-radius: var(--r-pill); margin-bottom: 28px; }
+.tab { min-height: 44px; border: 0; border-radius: var(--r-pill); background: transparent; color: var(--navy); font: 600 15px/1 var(--font); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--navy); color: var(--white); }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+form[hidden] { display: none; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field.full { grid-column: 1 / -1; }
+.field label { font-size: 14px; font-weight: 600; color: var(--navy); }
+.field input, .field select { width: 100%; min-height: 48px; padding: 0 16px; border: 1.5px solid #CBD2E0; border-radius: var(--r-field); background: var(--white); color: var(--navy); font: 400 16px/1.2 var(--font); }
+.field input::placeholder { color: #8A94AD; }
+.field input:focus, .field select:focus { outline: none; border-color: var(--emerald); box-shadow: 0 0 0 4px rgba(0, 201, 141, 0.25); }
+.consent { grid-column: 1 / -1; display: grid; grid-template-columns: 20px 1fr; gap: 12px; align-items: start; font-size: 14px; }
+.consent input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--emerald); }
+.form-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.form-foot small { font-size: 13px; flex: 1; min-width: 200px; }
+.status { grid-column: 1 / -1; border-radius: var(--r-card); padding: 14px 16px; font-size: 14px; font-weight: 600; background: var(--mint); color: var(--navy); }
+.status[hidden] { display: none; }
+.status.is-error { background: #FDECEC; color: #8A1C1C; }
+
+/* about */
+.about .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; }
+.about-body { display: flex; flex-direction: column; gap: 20px; }
+.about-body p { max-width: 65ch; }
+.pillars { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 12px; }
+.pillars li { border-top: 2px solid var(--emerald); padding-top: 12px; }
+.pillars strong { display: block; color: var(--navy); font-size: 16px; }
+.pillars span { font-size: 15px; }
+
+/* footer */
+.site-footer { background: var(--navy); color: rgba(255, 255, 255, 0.78); border-top: 1px solid var(--line-on-navy); }
+.site-footer .wrap { padding-top: 56px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 32px; }
+.foot-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 24px; }
+.foot-links a { color: var(--white); text-decoration: none; font-size: 15px; font-weight: 600; }
+.foot-links a:hover { color: var(--mint); }
+.rule { height: 2px; background: var(--gradient); border-radius: 2px; }
+.disclaimer { font-size: 13px; max-width: 90ch; }
+.foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; }
+.foot-bottom strong { color: var(--white); font-weight: 600; }
+
+@media (max-width: 900px) {
+  .section { padding: 64px 0; }
+  .nav a:not(.btn) { display: none; }
+  .hero .wrap, .join .wrap, .about .wrap, .offer.is-brief { grid-template-columns: 1fr; gap: 40px; }
+  .hero .wrap { padding-top: 56px; padding-bottom: 64px; }
+  .hero-art { max-width: 420px; }
+  .stats, .path-grid, .offer-grid { grid-template-columns: 1fr; gap: 24px; }
+  .offer.is-brief { grid-column: auto; }
+  .series { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .wrap { padding: 0 16px; }
+  form, .pillars { grid-template-columns: 1fr; }
+  .form-card, .path-body, .offer { padding: 24px; }
+  .path-head { padding: 20px 24px; }
+  .logo svg { height: 48px; }
+  .cta-row .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+  .btn:hover { transform: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header on-navy">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Green Tech Investors, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 369.12 103.50" role="img" aria-label="Green Tech Investors"><title>Green Tech Investors</title><defs><linearGradient id="gh" gradientUnits="userSpaceOnUse" x1="14" y1="84" x2="86" y2="30"><stop offset="0" stop-color="#00C98D"/><stop offset="1" stop-color="#01BAF2"/></linearGradient></defs><g transform="translate(8.500 -3.000) scale(1.0000)"><path d="M40 58C28 44 34 26 52 24C56 40 50 52 40 58Z" fill="#00C98D"/><path d="M14 84L40 58L56 68L86 30" fill="none" stroke="url(#gh)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="86" cy="30" r="9" fill="#01BAF2"/></g><path d="M143.95 50.74C151.68 50.74 157.21 45.93 157.21 37.89V33.93H144.3V39.16H150.32C150.24 42.44 148 44.48 144.01 44.48C139.47 44.48 136.8 41.1 136.8 35.24C136.8 29.42 139.61 26.08 143.99 26.08C146.97 26.08 148.99 27.56 149.67 30.04H156.89C156.14 24.04 150.79 19.82 143.87 19.82C135.85 19.82 129.5 25.5 129.5 35.34C129.5 44.86 135.34 50.74 143.95 50.74ZM160.49 50.34H167.55V38.01C167.55 35.3 169.47 33.48 172.07 33.48C172.92 33.48 174.2 33.62 174.86 33.84V27.7C174.28 27.56 173.53 27.46 172.86 27.46C170.38 27.46 168.39 28.89 167.59 31.86H167.34V27.74H160.49ZM186.43 50.76C191.9 50.76 195.6 48.28 196.74 44.36L190.45 43.33C189.88 44.84 188.45 45.65 186.55 45.65C183.88 45.65 182.08 44.03 181.96 40.76H197.06V38.98C197.06 31.52 192.51 27.46 186.16 27.46C179.37 27.46 175.03 32.15 175.03 39.12C175.03 46.36 179.33 50.76 186.43 50.76ZM182 36.65C182.26 34.17 183.74 32.57 186.22 32.57C188.69 32.57 190.09 34.09 190.37 36.65ZM210.46 50.76C215.94 50.76 219.64 48.28 220.77 44.36L214.49 43.33C213.92 44.84 212.48 45.65 210.58 45.65C207.92 45.65 206.12 44.03 206 40.76H221.1V38.98C221.1 31.52 216.55 27.46 210.2 27.46C203.41 27.46 199.06 32.15 199.06 39.12C199.06 46.36 203.37 50.76 210.46 50.76ZM206.04 36.65C206.3 34.17 207.77 32.57 210.26 32.57C212.73 32.57 214.12 34.09 214.4 36.65ZM231.02 37.44C231.02 34.81 232.58 33.26 234.88 33.26C237.19 33.26 238.56 34.77 238.56 37.32V50.34H245.62V35.95C245.62 30.83 242.52 27.46 237.79 27.46C234.14 27.46 231.91 29.48 230.72 32.61L230.6 27.74H223.97V50.34H231.02ZM256.68 26.04H265.79V50.34H272.91V26.04H282.03V20.22H256.68ZM292.15 50.76C297.63 50.76 301.33 48.28 302.46 44.36L296.18 43.33C295.61 44.84 294.18 45.65 292.28 45.65C289.61 45.65 287.81 44.03 287.69 40.76H302.79V38.98C302.79 31.52 298.24 27.46 291.89 27.46C285.1 27.46 280.75 32.15 280.75 39.12C280.75 46.36 285.06 50.76 292.15 50.76ZM287.73 36.65C287.99 34.17 289.47 32.57 291.95 32.57C294.42 32.57 295.81 34.09 296.1 36.65ZM316.15 50.76C321.97 50.76 325.87 47.63 326.58 42.58L320.07 41.53C319.65 43.97 318.31 45.37 316.23 45.37C313.52 45.37 311.99 42.96 311.99 39.08C311.99 35.18 313.52 32.85 316.23 32.85C318.31 32.85 319.61 34.21 320.05 36.57L326.56 35.48C325.85 30.57 321.91 27.46 316.15 27.46C309.07 27.46 304.79 32.15 304.79 39.12C304.79 46.07 309.07 50.76 316.15 50.76ZM336.53 37.44C336.53 34.81 338.08 33.26 340.39 33.26C342.69 33.26 344.07 34.77 344.07 37.32V50.34H351.12V35.95C351.12 30.83 348.03 27.46 343.3 27.46C339.78 27.46 337.6 29.32 336.39 32.23V20.22H329.47V50.34H336.53Z" fill="#FFFFFF"/><path d="M131.86 70.52H129.5V83.68H131.86ZM142.29 83.68H144.7V77.14C144.7 76.41 144.62 75.02 144.53 73.4C145.41 75.11 145.91 76.05 146.6 77.15L150.71 83.68H153.39V70.52H150.99V77.43C150.99 78.23 151.04 79.57 151.13 80.84C150.56 79.52 149.98 78.52 149.51 77.77L144.96 70.52H142.29ZM167.63 83.68H170.62L175.23 70.52H172.65L170.39 77.36C170.02 78.53 169.62 79.97 169.14 81.8C168.65 79.99 168.23 78.52 167.86 77.36L165.53 70.52H162.94ZM184.77 83.68H193.36V81.7H187.13V78.02H192.87V76.06H187.13V72.5H193.33V70.52H184.77ZM208.14 83.89C211.28 83.89 213.12 82.31 213.12 79.99C213.12 77.69 211.2 76.68 209.25 76.21L208.02 75.89C206.95 75.62 205.78 75.18 205.78 74.08C205.78 73.08 206.68 72.35 208.16 72.35C209.59 72.35 210.54 73 210.65 74.12H212.94C212.88 71.92 211.01 70.34 208.2 70.34C205.44 70.34 203.39 71.9 203.39 74.22C203.39 76.08 204.69 77.19 206.89 77.75L208.38 78.14C209.81 78.51 210.76 78.95 210.76 79.97C210.76 81.1 209.67 81.87 208.12 81.87C206.63 81.87 205.46 81.2 205.35 79.81H203.03C203.13 82.41 205.07 83.89 208.14 83.89ZM222.48 72.5H226.54V83.68H228.9V72.5H232.96V70.52H222.48ZM247.87 83.86C251.32 83.86 253.91 81.36 253.91 77.11C253.91 72.85 251.32 70.34 247.87 70.34C244.42 70.34 241.82 72.85 241.82 77.11C241.82 81.35 244.42 83.86 247.87 83.86ZM247.87 81.75C245.72 81.75 244.19 80.11 244.19 77.11C244.19 74.1 245.72 72.45 247.87 72.45C250.01 72.45 251.53 74.09 251.53 77.11C251.53 80.11 250.01 81.75 247.87 81.75ZM263.93 83.68H266.29V78.85H268.75L271.33 83.68H273.98L271.12 78.45C272.68 77.83 273.49 76.52 273.49 74.73C273.49 72.22 271.88 70.52 268.85 70.52H263.93ZM266.29 76.9V72.5H268.49C270.28 72.5 271.08 73.33 271.08 74.73C271.08 76.13 270.28 76.9 268.51 76.9ZM288.14 83.89C291.29 83.89 293.13 82.31 293.13 79.99C293.13 77.69 291.21 76.68 289.25 76.21L288.03 75.89C286.96 75.62 285.78 75.18 285.78 74.08C285.78 73.08 286.68 72.35 288.17 72.35C289.59 72.35 290.55 73 290.66 74.12H292.95C292.89 71.92 291.01 70.34 288.2 70.34C285.45 70.34 283.4 71.9 283.4 74.22C283.4 76.08 284.69 77.19 286.9 77.75L288.39 78.14C289.81 78.51 290.77 78.95 290.77 79.97C290.77 81.1 289.68 81.87 288.12 81.87C286.64 81.87 285.46 81.2 285.36 79.81H283.03C283.14 82.41 285.07 83.89 288.14 83.89Z" fill="#00C98D"/></svg></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#founders">For founders</a>
+      <a href="#investors">For investors</a>
+      <a href="#weekly-brief">The Weekly Brief</a>
+      <a href="#about">About</a>
+      <a class="btn btn-primary" href="#join">Join free</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero on-navy">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="label">Canada's green tech community · Founding members</p>
+        <h1>Where green tech meets <span class="key">capital</span><span class="dot">.</span></h1>
+        <p class="lede">Green Tech Investors is the Canadian media company and open community where green tech founders and investors find each other. Regulation, funding and ventures, clearly explained, in one place.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#join">Join as a founding member</a>
+          <a class="btn btn-ghost" href="#weekly-brief">See The Weekly Brief</a>
+        </div>
+        <p class="hero-note">Free to join. Premium comes later, for those who want more.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="hero-line" gradientUnits="userSpaceOnUse" x1="40" y1="312" x2="432" y2="56">
+              <stop offset="0" stop-color="#00C98D"/><stop offset="1" stop-color="#01BAF2"/>
+            </linearGradient>
+          </defs>
+          <path transform="translate(-54 12)" d="M186 208C150 166 168 112 222 106C234 154 216 190 186 208Z" fill="#00C98D"/>
+          <path d="M40 312L132 220L188 256L294 122L350 158L432 56" fill="none" stroke="url(#hero-line)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="432" cy="56" r="20" fill="#01BAF2"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="label">Why now</p>
+        <h2 id="why-title">Canada builds remarkable green technology. Too much of it stalls before it scales.</h2>
+        <p class="lede">Founders struggle to reach investors. Investors struggle to find and understand green tech ventures. Research stays in the lab. We are closing that gap with clear information and an open community.</p>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <p class="num">15–20</p>
+          <p class="what">active climate venture investors in Canada</p>
+          <p class="src">Source: <a href="https://news.climatetechcanada.ca/p/ctc-62-canadian-climate-investment">Climate Tech Canada</a></p>
+        </div>
+        <div class="stat">
+          <p class="num">83%</p>
+          <p class="what">of private Canadian climate tech investment leaves the country</p>
+          <p class="src">Source: <a href="https://alpha.sustainablebiz.ca/canada-risks-falling-behind-climate-tech-investment-report">BCG, reported by SustainableBiz Canada</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section paths" aria-labelledby="paths-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="label">Two ways in</p>
+        <h2 id="paths-title">One community, built for both sides of the table</h2>
+      </div>
+      <div class="path-grid">
+        <article class="path" id="founders">
+          <div class="path-head">
+            <p class="label">For founders</p>
+            <h3>Get seen by the right investors</h3>
+          </div>
+          <div class="path-body">
+            <p>For Canadian green tech founders, pre-seed to Series A, in energy, cleantech, agritech, circular economy, water and mobility.</p>
+            <ul class="checks">
+              <li>Tell your venture's impact and growth story in plain language</li>
+              <li>Follow grants, tax credits and policy changes every week</li>
+              <li>Get ready to raise, with practical fundraising content</li>
+              <li>Researchers and spin-offs are welcome, not only startups</li>
+            </ul>
+            <a class="btn btn-primary" href="#join" data-pick="founder">Join as a founder</a>
+          </div>
+        </article>
+        <article class="path" id="investors">
+          <div class="path-head">
+            <p class="label">For investors</p>
+            <h3>Discover green tech ventures</h3>
+          </div>
+          <div class="path-body">
+            <p>For angels, impact funds, family offices, VCs and corporate investors who want to understand the sector before they commit time to it.</p>
+            <ul class="checks">
+              <li>See emerging Canadian green ventures early</li>
+              <li>Read trends, policy incentives and impact metrics, explained</li>
+              <li>Learn how each featured venture maps to the UN Sustainable Development Goals</li>
+              <li>Meet founders and other investors in one network</li>
+            </ul>
+            <a class="btn btn-primary" href="#join" data-pick="investor">Join as an investor</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="weekly-brief" aria-labelledby="offer-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="label">What members get</p>
+        <h2 id="offer-title">Clear insight first. Real connections next.</h2>
+      </div>
+      <div class="offer-grid">
+        <div class="offer is-brief">
+          <div class="stack">
+            <p class="when">Every week · Free</p>
+            <h3>The Weekly Brief</h3>
+            <p>Regulation, funding and ventures in one weekly read. Written for busy people, with a source on every figure.</p>
+          </div>
+          <ul class="series">
+            <li><strong>Grant Watch</strong><span>What opened, what closed, and who qualifies</span></li>
+            <li><strong>Venture of the Week</strong><span>One green venture and the problem it solves</span></li>
+            <li><strong>Founder Spotlight</strong><span>The people building Canada's green economy</span></li>
+          </ul>
+        </div>
+        <div class="offer">
+          <p class="when">Monthly</p>
+          <h3>Investor briefing</h3>
+          <p>Three trends, one policy change and one venture to watch, in a format you can read in five minutes.</p>
+        </div>
+        <div class="offer">
+          <p class="when">Quarterly</p>
+          <h3>Live briefing</h3>
+          <p>A 45-minute online session with a guest expert and open questions.</p>
+        </div>
+        <div class="offer">
+          <p class="when">On demand</p>
+          <h3>The Visionaries podcast</h3>
+          <p>Conversations with founders about what it takes to build and fund a venture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section join on-navy" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="label">Founding members</p>
+        <h2 id="join-title">Join the community</h2>
+        <p class="lede">Tell us who you are so we can send you what is useful. It takes about a minute.</p>
+        <ul class="join-points">
+          <li>Free to join</li>
+          <li>The Weekly Brief in your inbox</li>
+          <li>First invitations to briefings and events</li>
+        </ul>
+      </div>
+
+      <div class="form-card">
+        <div class="tabs" role="tablist" aria-label="I am joining as">
+          <button class="tab" role="tab" id="tab-founder" aria-controls="form-founder" aria-selected="true" type="button">I'm a founder</button>
+          <button class="tab" role="tab" id="tab-investor" aria-controls="form-investor" aria-selected="false" type="button" tabindex="-1">I'm an investor</button>
+        </div>
+
+        <form id="form-founder" role="tabpanel" aria-labelledby="tab-founder" data-form="founder" novalidate>
+          <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field full"><label for="f-venture">Venture or research project</label><input id="f-venture" name="venture" type="text" autocomplete="organization" required></div>
+          <div class="field"><label for="f-sector">Sector</label>
+            <select id="f-sector" name="sector" required>
+              <option value="">Choose one</option>
+              <option>Clean energy</option><option>Cleantech</option><option>Agritech</option><option>Circular economy</option><option>Water</option><option>Mobility</option><option>Other</option>
+            </select></div>
+          <div class="field"><label for="f-stage">Stage</label>
+            <select id="f-stage" name="stage" required>
+              <option value="">Choose one</option>
+              <option>Research or spin-off</option><option>Pre-seed</option><option>Seed</option><option>Series A</option><option>Later stage</option>
+            </select></div>
+          <div class="field full"><label for="f-province">Province or territory</label>
+            <select id="f-province" name="province" required>
+              <option value="">Choose one</option>
+              <option>Alberta</option><option>British Columbia</option><option>Manitoba</option><option>New Brunswick</option><option>Newfoundland and Labrador</option><option>Northwest Territories</option><option>Nova Scotia</option><option>Nunavut</option><option>Ontario</option><option>Prince Edward Island</option><option>Quebec</option><option>Saskatchewan</option><option>Yukon</option><option>Outside Canada</option>
+            </select></div>
+          <label class="consent" for="f-consent"><input id="f-consent" name="consent" type="checkbox" required><span>I agree to receive The Weekly Brief and community emails from Green Tech Investors. I can unsubscribe at any time.</span></label>
+          <p class="status" id="f-status" role="status" hidden></p>
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">Join as a founder</button>
+            <small>We use your details only to run the community.</small>
+          </div>
+        </form>
+
+        <form id="form-investor" role="tabpanel" aria-labelledby="tab-investor" data-form="investor" novalidate hidden>
+          <div class="field"><label for="i-name">Full name</label><input id="i-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="i-email">Email</label><input id="i-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="i-type">Investor type</label>
+            <select id="i-type" name="investor_type" required>
+              <option value="">Choose one</option>
+              <option>Angel investor</option><option>Impact fund</option><option>Family office</option><option>Venture capital</option><option>Corporate investor</option><option>New to investing</option><option>Other</option>
+            </select></div>
+          <div class="field"><label for="i-org">Organization <span style="font-weight:400">(optional)</span></label><input id="i-org" name="organization" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="i-sector">Sector you follow most</label>
+            <select id="i-sector" name="sector" required>
+              <option value="">Choose one</option>
+              <option>All green tech</option><option>Clean energy</option><option>Cleantech</option><option>Agritech</option><option>Circular economy</option><option>Water</option><option>Mobility</option>
+            </select></div>
+          <div class="field"><label for="i-province">Province or territory</label>
+            <select id="i-province" name="province" required>
+              <option value="">Choose one</option>
+              <option>Alberta</option><option>British Columbia</option><option>Manitoba</option><option>New Brunswick</option><option>Newfoundland and Labrador</option><option>Northwest Territories</option><option>Nova Scotia</option><option>Nunavut</option><option>Ontario</option><option>Prince Edward Island</option><option>Quebec</option><option>Saskatchewan</option><option>Yukon</option><option>Outside Canada</option>
+            </select></div>
+          <label class="consent" for="i-consent"><input id="i-consent" name="consent" type="checkbox" required><span>I agree to receive The Weekly Brief and community emails from Green Tech Investors. I can unsubscribe at any time.</span></label>
+          <p class="status" id="i-status" role="status" hidden></p>
+          <div class="form-foot">
+            <button class="btn btn-primary" type="submit">Join as an investor</button>
+            <small>We use your details only to run the community.</small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="label">About</p>
+        <h2 id="about-title">A media company helping to democratize green investment</h2>
+      </div>
+      <div class="about-body">
+        <p>Green Tech Investors was created in Ottawa to help capital reach the green ventures that need it. We explain like an expert and speak like a peer: plain words, sourced numbers, and no hype.</p>
+        <p>We believe sustainability and profitability go together, and that founders, investors and researchers grow faster in the same room.</p>
+        <ul class="pillars">
+          <li><strong>Clarity</strong><span>We make green tech investing understandable.</span></li>
+          <li><strong>Rigor</strong><span>Sourced data and plain-language venture profiles.</span></li>
+          <li><strong>Connection</strong><span>The right people, in the same room.</span></li>
+          <li><strong>Impact</strong><span>Capital can seek returns and advance the SDGs.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="#top" aria-label="Green Tech Investors, back to top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 369.12 103.50" role="img" aria-label="Green Tech Investors"><title>Green Tech Investors</title><defs><linearGradient id="gf" gradientUnits="userSpaceOnUse" x1="14" y1="84" x2="86" y2="30"><stop offset="0" stop-color="#00C98D"/><stop offset="1" stop-color="#01BAF2"/></linearGradient></defs><g transform="translate(8.500 -3.000) scale(1.0000)"><path d="M40 58C28 44 34 26 52 24C56 40 50 52 40 58Z" fill="#00C98D"/><path d="M14 84L40 58L56 68L86 30" fill="none" stroke="url(#gf)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="86" cy="30" r="9" fill="#01BAF2"/></g><path d="M143.95 50.74C151.68 50.74 157.21 45.93 157.21 37.89V33.93H144.3V39.16H150.32C150.24 42.44 148 44.48 144.01 44.48C139.47 44.48 136.8 41.1 136.8 35.24C136.8 29.42 139.61 26.08 143.99 26.08C146.97 26.08 148.99 27.56 149.67 30.04H156.89C156.14 24.04 150.79 19.82 143.87 19.82C135.85 19.82 129.5 25.5 129.5 35.34C129.5 44.86 135.34 50.74 143.95 50.74ZM160.49 50.34H167.55V38.01C167.55 35.3 169.47 33.48 172.07 33.48C172.92 33.48 174.2 33.62 174.86 33.84V27.7C174.28 27.56 173.53 27.46 172.86 27.46C170.38 27.46 168.39 28.89 167.59 31.86H167.34V27.74H160.49ZM186.43 50.76C191.9 50.76 195.6 48.28 196.74 44.36L190.45 43.33C189.88 44.84 188.45 45.65 186.55 45.65C183.88 45.65 182.08 44.03 181.96 40.76H197.06V38.98C197.06 31.52 192.51 27.46 186.16 27.46C179.37 27.46 175.03 32.15 175.03 39.12C175.03 46.36 179.33 50.76 186.43 50.76ZM182 36.65C182.26 34.17 183.74 32.57 186.22 32.57C188.69 32.57 190.09 34.09 190.37 36.65ZM210.46 50.76C215.94 50.76 219.64 48.28 220.77 44.36L214.49 43.33C213.92 44.84 212.48 45.65 210.58 45.65C207.92 45.65 206.12 44.03 206 40.76H221.1V38.98C221.1 31.52 216.55 27.46 210.2 27.46C203.41 27.46 199.06 32.15 199.06 39.12C199.06 46.36 203.37 50.76 210.46 50.76ZM206.04 36.65C206.3 34.17 207.77 32.57 210.26 32.57C212.73 32.57 214.12 34.09 214.4 36.65ZM231.02 37.44C231.02 34.81 232.58 33.26 234.88 33.26C237.19 33.26 238.56 34.77 238.56 37.32V50.34H245.62V35.95C245.62 30.83 242.52 27.46 237.79 27.46C234.14 27.46 231.91 29.48 230.72 32.61L230.6 27.74H223.97V50.34H231.02ZM256.68 26.04H265.79V50.34H272.91V26.04H282.03V20.22H256.68ZM292.15 50.76C297.63 50.76 301.33 48.28 302.46 44.36L296.18 43.33C295.61 44.84 294.18 45.65 292.28 45.65C289.61 45.65 287.81 44.03 287.69 40.76H302.79V38.98C302.79 31.52 298.24 27.46 291.89 27.46C285.1 27.46 280.75 32.15 280.75 39.12C280.75 46.36 285.06 50.76 292.15 50.76ZM287.73 36.65C287.99 34.17 289.47 32.57 291.95 32.57C294.42 32.57 295.81 34.09 296.1 36.65ZM316.15 50.76C321.97 50.76 325.87 47.63 326.58 42.58L320.07 41.53C319.65 43.97 318.31 45.37 316.23 45.37C313.52 45.37 311.99 42.96 311.99 39.08C311.99 35.18 313.52 32.85 316.23 32.85C318.31 32.85 319.61 34.21 320.05 36.57L326.56 35.48C325.85 30.57 321.91 27.46 316.15 27.46C309.07 27.46 304.79 32.15 304.79 39.12C304.79 46.07 309.07 50.76 316.15 50.76ZM336.53 37.44C336.53 34.81 338.08 33.26 340.39 33.26C342.69 33.26 344.07 34.77 344.07 37.32V50.34H351.12V35.95C351.12 30.83 348.03 27.46 343.3 27.46C339.78 27.46 337.6 29.32 336.39 32.23V20.22H329.47V50.34H336.53Z" fill="#FFFFFF"/><path d="M131.86 70.52H129.5V83.68H131.86ZM142.29 83.68H144.7V77.14C144.7 76.41 144.62 75.02 144.53 73.4C145.41 75.11 145.91 76.05 146.6 77.15L150.71 83.68H153.39V70.52H150.99V77.43C150.99 78.23 151.04 79.57 151.13 80.84C150.56 79.52 149.98 78.52 149.51 77.77L144.96 70.52H142.29ZM167.63 83.68H170.62L175.23 70.52H172.65L170.39 77.36C170.02 78.53 169.62 79.97 169.14 81.8C168.65 79.99 168.23 78.52 167.86 77.36L165.53 70.52H162.94ZM184.77 83.68H193.36V81.7H187.13V78.02H192.87V76.06H187.13V72.5H193.33V70.52H184.77ZM208.14 83.89C211.28 83.89 213.12 82.31 213.12 79.99C213.12 77.69 211.2 76.68 209.25 76.21L208.02 75.89C206.95 75.62 205.78 75.18 205.78 74.08C205.78 73.08 206.68 72.35 208.16 72.35C209.59 72.35 210.54 73 210.65 74.12H212.94C212.88 71.92 211.01 70.34 208.2 70.34C205.44 70.34 203.39 71.9 203.39 74.22C203.39 76.08 204.69 77.19 206.89 77.75L208.38 78.14C209.81 78.51 210.76 78.95 210.76 79.97C210.76 81.1 209.67 81.87 208.12 81.87C206.63 81.87 205.46 81.2 205.35 79.81H203.03C203.13 82.41 205.07 83.89 208.14 83.89ZM222.48 72.5H226.54V83.68H228.9V72.5H232.96V70.52H222.48ZM247.87 83.86C251.32 83.86 253.91 81.36 253.91 77.11C253.91 72.85 251.32 70.34 247.87 70.34C244.42 70.34 241.82 72.85 241.82 77.11C241.82 81.35 244.42 83.86 247.87 83.86ZM247.87 81.75C245.72 81.75 244.19 80.11 244.19 77.11C244.19 74.1 245.72 72.45 247.87 72.45C250.01 72.45 251.53 74.09 251.53 77.11C251.53 80.11 250.01 81.75 247.87 81.75ZM263.93 83.68H266.29V78.85H268.75L271.33 83.68H273.98L271.12 78.45C272.68 77.83 273.49 76.52 273.49 74.73C273.49 72.22 271.88 70.52 268.85 70.52H263.93ZM266.29 76.9V72.5H268.49C270.28 72.5 271.08 73.33 271.08 74.73C271.08 76.13 270.28 76.9 268.51 76.9ZM288.14 83.89C291.29 83.89 293.13 82.31 293.13 79.99C293.13 77.69 291.21 76.68 289.25 76.21L288.03 75.89C286.96 75.62 285.78 75.18 285.78 74.08C285.78 73.08 286.68 72.35 288.17 72.35C289.59 72.35 290.55 73 290.66 74.12H292.95C292.89 71.92 291.01 70.34 288.2 70.34C285.45 70.34 283.4 71.9 283.4 74.22C283.4 76.08 284.69 77.19 286.9 77.75L288.39 78.14C289.81 78.51 290.77 78.95 290.77 79.97C290.77 81.1 289.68 81.87 288.12 81.87C286.64 81.87 285.46 81.2 285.36 79.81H283.03C283.14 82.41 285.07 83.89 288.14 83.89Z" fill="#00C98D"/></svg></a>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#founders">For founders</a>
+        <a href="#investors">For investors</a>
+        <a href="#weekly-brief">The Weekly Brief</a>
+        <a href="#about">About</a>
+        <a href="#join">Join free</a>
+      </nav>
+    </div>
+    <div class="rule"></div>
+    <p class="disclaimer">Green Tech Investors is a media and community platform. Content on this site is for information only. It is not investment, legal or tax advice, and nothing here is an offer or solicitation to buy or sell securities.</p>
+    <div class="foot-bottom">
+      <span><strong>A Bootstrappee venture</strong> · Ottawa, Canada</span>
+      <span>© 2026 Green Tech Investors</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------------------------------------------------------------------------
+   FORM SETUP
+   Paste the URL that should receive sign-ups (for example a Google Apps Script
+   web app that writes to a Google Sheet, or a Formspree endpoint).
+   While this is empty, the forms validate but send nothing.
+   --------------------------------------------------------------------------- */
+var FORM_ENDPOINT = "";
+
+(function () {
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var forms = { founder: document.getElementById("form-founder"), investor: document.getElementById("form-investor") };
+
+  function pick(kind) {
+    tabs.forEach(function (t) {
+      var on = t.id === "tab-" + kind;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+    });
+    forms.founder.hidden = kind !== "founder";
+    forms.investor.hidden = kind !== "investor";
+  }
+
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { pick(t.id.replace("tab-", "")); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+      pick(next.id.replace("tab-", ""));
+      next.focus();
+    });
+  });
+
+  document.querySelectorAll("[data-pick]").forEach(function (a) {
+    a.addEventListener("click", function () { pick(a.getAttribute("data-pick")); });
+  });
+
+  function show(el, text, isError) {
+    el.textContent = text;
+    el.classList.toggle("is-error", !!isError);
+    el.hidden = false;
+  }
+
+  Object.keys(forms).forEach(function (kind) {
+    var form = forms[kind];
+    var status = form.querySelector(".status");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        show(status, "Please fill in every field and tick the consent box.", true);
+        var bad = form.querySelector(":invalid");
+        if (bad) bad.focus();
+        return;
+      }
+      if (!FORM_ENDPOINT) {
+        show(status, "Preview only: this form is not connected yet, so nothing was sent.", false);
+        return;
+      }
+      var data = new FormData(form);
+      data.append("audience", kind);
+      var button = form.querySelector("button[type=submit]");
+      button.disabled = true;
+      fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } })
+        .then(function (r) {
+          if (!r.ok) throw new Error("bad response");
+          form.reset();
+          show(status, "You're in. Watch your inbox for The Weekly Brief.", false);
+        })
+        .catch(function () {
+          show(status, "We couldn't send your details. Please try again in a moment.", true);
+        })
+        .then(function () { button.disabled = false; });
+    });
+  });
+})();
+</script>
+
+<!-- Brand Art: back-to-portfolio page peel -->
+<style>
+.ba-peel{position:fixed;top:0;right:0;width:96px;height:96px;z-index:2147483647;display:block;text-decoration:none;transition:width .25s ease,height .25s ease;filter:drop-shadow(-2px 3px 4px rgba(0,0,0,.3))}
+.ba-peel:hover,.ba-peel:focus-visible{width:132px;height:132px}
+.ba-peel:focus-visible{outline:3px solid #D9577A;outline-offset:2px}
+.ba-under{position:absolute;inset:0;background:#121212;clip-path:polygon(0 0,100% 0,100% 100%)}
+.ba-under svg{position:absolute;right:10px;top:9px;width:24px;height:24px}
+.ba-under b{position:absolute;right:7px;top:38px;font:600 10px/1 Poppins,Arial,sans-serif;color:#fff;white-space:nowrap}
+.ba-peel:hover .ba-under svg,.ba-peel:focus-visible .ba-under svg{width:30px;height:30px;right:12px;top:11px}
+.ba-peel:hover .ba-under b,.ba-peel:focus-visible .ba-under b{font-size:12px;top:48px;right:9px}
+.ba-flap{position:absolute;inset:0;clip-path:polygon(0 0,100% 100%,36% 64%);background:linear-gradient(225deg,#FBEFF3 0%,#ffffff 45%,#e9dde1 100%)}
+.ba-flap::after{content:"";position:absolute;inset:0;background:linear-gradient(225deg,rgba(217,87,122,0) 46%,rgba(217,87,122,.35) 50%,rgba(217,87,122,0) 56%)}
+@media (max-width:600px){.ba-peel{width:82px;height:82px}.ba-under b{top:34px;font-size:9.5px}}
+@media (prefers-reduced-motion:reduce){.ba-peel{transition:none}}
+@media print{.ba-peel{display:none}}
+</style>
+<a class="ba-peel" href="../../portfolio.html#site-green-tech-investors" aria-label="Back to the Brand Art portfolio" title="Back to Brand Art portfolio">
+  <span class="ba-under"><svg viewBox="123 38 34 34" aria-hidden="true"><path d="M138.600 38.000 L123.000 72.000 L131.500 72.000 L135.000 63.500 L138.600 63.500 L138.600 57.877 L138.585 57.870 L138.400 57.771 L138.222 57.661 L138.052 57.539 L137.890 57.406 L137.737 57.263 L137.594 57.110 L137.461 56.948 L137.339 56.778 L137.229 56.600 L137.130 56.415 L137.044 56.225 L136.970 56.029 L136.909 55.828 L136.861 55.624 L136.827 55.418 L136.807 55.209 L136.800 55.000 L136.807 54.791 L136.827 54.582 L136.861 54.376 L136.909 54.172 L136.970 53.971 L137.044 53.775 L137.130 53.585 L137.229 53.400 L137.339 53.222 L137.461 53.052 L137.594 52.890 L137.737 52.737 L137.890 52.594 L138.052 52.461 L138.222 52.339 L138.400 52.229 L138.585 52.130 L138.600 52.123 Z" fill="#fff"/><path d="M141.400 63.500 L145.000 63.500 L148.500 72.000 L157.000 72.000 L141.400 38.000 L141.400 52.123 L141.415 52.130 L141.600 52.229 L141.778 52.339 L141.948 52.461 L142.110 52.594 L142.263 52.737 L142.406 52.890 L142.539 53.052 L142.661 53.222 L142.771 53.400 L142.870 53.585 L142.956 53.775 L143.030 53.971 L143.091 54.172 L143.139 54.376 L143.173 54.582 L143.193 54.791 L143.200 55.000 L143.193 55.209 L143.173 55.418 L143.139 55.624 L143.091 55.828 L143.030 56.029 L142.956 56.225 L142.870 56.415 L142.771 56.600 L142.661 56.778 L142.539 56.948 L142.406 57.110 L142.263 57.263 L142.110 57.406 L141.948 57.539 L141.778 57.661 L141.600 57.771 L141.415 57.870 L141.400 57.877 Z" fill="#D9577A"/></svg><b>&larr; Back</b></span>
+  <span class="ba-flap"></span>
+</a>
+<script id="ba-peel-hide">try{if(/[?&]preview=1/.test(location.search)){document.querySelector(".ba-peel").style.display="none"}}catch(e){}</script>
+</body>
+</html>
